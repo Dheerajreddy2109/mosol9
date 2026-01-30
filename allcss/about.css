@@ -1,0 +1,385 @@
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  /* overflow: hidden; */
+
+}
+
+
+
+/* gsap zoom start */
+.scrollzoom-wrapper,
+        .scrollzoom-content {
+           
+                position: relative;
+                width: 100%;
+                height: 100vh;
+                overflow: hidden;
+                
+            
+        }
+
+
+
+
+        .scrollzoom-content .scrollzoom-section {
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+          
+            /* align-items: center; */
+        }
+
+        .scrollzoom-content .scrollzoom-section.scrollzoom-hero {
+            /* background-color: #ffdd00; */
+            width: 100%;
+            height: 100vh;
+          
+        }
+
+        .scrollzoom-image-container {
+            width: 100%;
+            height: 100vh;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 2;
+            perspective: 500px;
+            overflow: hidden;
+        }
+
+        .scrollzoom-image-container img {
+            width: 100%;
+            height: auto;
+        }
+
+        .scrolling-text-for-banner {
+          width: 100%;
+          display: flex;
+          justify-content: flex-start;
+          align-items: center;
+          flex-shrink: 0;
+          background-color: #ffdd00;
+          position: relative;
+          overflow: hidden; /* Hide overflow to create a seamless scroll */
+        }
+        
+        .scrolling-text-for-banner p {
+          width: fit-content;
+          font-family: rubik;
+          font-size: 250px; /* Adjust font size as needed */
+          font-weight: 600;
+          white-space: nowrap; /* Prevent text from wrapping */
+          animation: text-scrolling-otherpages 55s linear infinite; /* Adjust duration as needed */
+          padding-right: 20px; /* Add spacing between text copies */
+        }
+        
+        @keyframes text-scrolling-otherpages {
+          from {
+            transform: translateX(0%); /* Start from the right side of the container */
+          }
+          to {
+            transform: translateX(-100%); /* Move to the left side of the container */
+          }
+        }
+/* gsap zoom End */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* back-ground-video section start  */
+
+.background-video-section {
+  margin-top: -20px;
+
+  position: relative;
+  padding-top: 140px;
+  padding-bottom: 200px;
+  background-color: rgb(0, 0, 0);
+  background-size: 40%;
+  overflow: hidden;
+  padding-left: 50px;
+  padding-right: 50px;
+  height: 300vh;
+  z-index: 2000;
+}
+.heading-white {
+  font-family: Host Grotesk;
+  font-size: 70px;
+  font-weight: 500;
+  line-height: 70px;
+  color: rgb(255, 255, 255);
+text-align: center;
+
+}
+
+.background-video-section::after {
+  content: "";  
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;  
+  height: 100%; 
+  background: url("../src/Home-imgs/minion-bg-img.png") no-repeat center center;
+background-attachment: fixed;
+  background-size: 45%;
+  opacity: 0.15; 
+  z-index: -1; 
+}
+.background-video-section .heading-white
+{
+  margin-bottom: 100px;
+}
+
+
+
+
+
+
+.animating-png-container-0ne{
+  
+  position: absolute;
+  top: 25%;
+  left: 3%;
+  width: 35%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  flex-direction: column;
+
+  /* background-color: gray; */
+}
+.animating-png-container-two{
+  position: absolute;
+  top: 20%;
+  left: 70%;
+  width: 35%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  /* background-color: gray; */
+}
+.animating-png-container-three{
+  position: absolute;
+  top: 30%;
+  left: 35%;
+  width: 35%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  /* background-color: gray; */
+}
+.animating-png-container-four{
+  position: absolute;
+  top: 45%;
+  left: 70%;
+  width: 35%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  /* background-color: gray; */
+}
+.animating-png-container-five{
+  position: absolute;
+  top: 50%;
+  width: 35%;
+  left: 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  /* background-color: gray; */
+}
+.animating-png-container-six{
+  position: absolute;
+  top: 80%;
+  width: 35%;
+  left: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  /* background-color: gray; */
+}
+.animating-png-container-seven{
+  position: absolute;
+  top: 65%;
+  width: 35%;
+  left: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  /* background-color: gray; */
+}
+.mousetrack {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.animation-rocket {
+  position: relative;
+  transition: transform 0.5s ease-out;
+  /* Add a pre-hover animation */
+  animation: float 3s ease-in-out infinite;
+}
+.png-2nd-section {
+  position: relative;
+  width: 40%;
+  margin-left: -100px;
+  margin-bottom: 20px;
+}
+.animating-section-text {
+  width: 60%;
+  font-family: Poppins, sans-serif;
+  font-size: 20px;
+  color: white;
+}
+
+/* Keyframes for pre-hover animation */
+@keyframes float {
+  0%, 100% {
+      transform: translateY(0);
+  }
+  50% {
+      transform: translateY(-30px); /* Moves the image up slightly */
+  }
+ 
+}
+
+
+
+/* 
+.background-image-container {x
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: contain;
+  background-position: center;
+  background-color: black;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+.background-content {
+  position: relative;
+  padding: 50px;
+  color: white;
+} */
+
+
+/* .first-text-container,
+.second-text-container,
+.third-text-container {
+  margin: 100px 30px;
+}
+
+.inner-third-container p {
+  font-family: Poppins;
+  font-size: 10em;
+  color: white;
+  font-weight: 800;
+  letter-spacing: 5px;
+}
+
+#background-video-section {
+  position: relative;
+  height: 400vh;
+  overflow: hidden;
+} */
+
+
+
+
+
+
+/* back-ground-video section End  */
+
+
+
+
+
+/* end-section-about start */
+.end-section-about{
+  padding-top: 150px;
+  padding-bottom: 150px;
+  padding-left: 50px;
+  padding-right: 50px;
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  /* height: 800vh; */
+  flex-direction: column;
+}
+.hori-line-yellow{
+  margin-left: 235px;
+  width: 3%;
+  height: 2%;
+  background-color:#ffdd00;
+  border: none;
+}
+.text-head-white{
+  width: 100%;
+  
+}
+.text-head-white strong{
+  margin-right: 160px;
+  font-style: italic;
+}
+.margin-bottom{
+  margin-bottom: -65px;
+}
+
+
+.textanimation {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+
+
+.hori-line-yellow {
+  width: 100px;
+  height: 4px;
+  background: yellow;
+  margin-top: 10px;
+}
+
+
+/* end-section-about End */

@@ -1,0 +1,280 @@
+*{
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    /* overflow: hidden; */
+  
+  }
+  
+  
+  
+  /* gsap zoom start */
+  .scrollzoom-wrapper,
+          .scrollzoom-content {
+             
+                  position: relative;
+                  width: 100%;
+                  height: 100vh;
+                  overflow: hidden;
+                  
+              
+          }
+  
+  
+  
+  
+          .scrollzoom-content .scrollzoom-section {
+              width: 100%;
+              height: 100vh;
+              overflow: hidden;
+              display: flex;
+              justify-content: center;
+            
+              /* align-items: center; */
+          }
+  
+          .scrollzoom-content .scrollzoom-section.scrollzoom-hero {
+              /* background-color: #ffdd00; */
+              width: 100%;
+              height: 100vh;
+            
+          }
+  
+          .scrollzoom-image-container {
+              width: 100%;
+              height: 100vh;
+              position: absolute;
+              top: 0;
+              left: 0;
+              right: 0;
+              z-index: 2;
+              perspective: 500px;
+              overflow: hidden;
+          }
+  
+          .scrollzoom-image-container img {
+              width: 100%;
+              height: auto;
+          }
+  
+          .scrolling-text-for-banner {
+            width: 100%;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            flex-shrink: 0;
+            background-color: #ffdd00;
+            position: relative;
+            overflow: hidden; /* Hide overflow to create a seamless scroll */
+          }
+          
+          .scrolling-text-for-banner p {
+            width: fit-content;
+            font-family: rubik;
+            font-size: 250px; /* Adjust font size as needed */
+            font-weight: 600;
+            white-space: nowrap; /* Prevent text from wrapping */
+            animation: text-scrolling-otherpages 55s linear infinite; /* Adjust duration as needed */
+            padding-right: 20px; /* Add spacing between text copies */
+          }
+          
+          @keyframes text-scrolling-otherpages {
+            from {
+              transform: translateX(0%); /* Start from the right side of the container */
+            }
+            to {
+              transform: translateX(-100%); /* Move to the left side of the container */
+            }
+          }
+  /* gsap zoom End */
+  
+  
+  
+
+
+  /* contact Section start */
+  .contact-section{
+    margin-top:-20px ;
+  background-color: #000;
+    padding: 150px 50px;
+  }
+  .container {
+    display: flex;
+    background-color: #000; /* Black background */
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+.premium-content {
+    width: 50%;
+    padding: 2rem;
+    background: #111; /* Dark background for premium content */
+    color: #fff; /* White text */
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start ;
+}
+.premium-content h2 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    font-family: Host Grotesk;
+    color: #ffdd00; /* Yellow heading */
+}
+.premium-content p {
+    font-size: 1.9rem;
+    line-height: 1.5;
+    font-family: Host Grotesk;
+    margin-bottom: 1.5rem;
+}
+.premium-content h2 span{
+    display: flex;
+    align-items: start;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+}
+.premium-content p  span{
+    display: flex;
+    align-items: start;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+}
+.premium-content .address {
+    
+    margin-bottom: 1.5rem;
+   
+    font-family: poppins;
+    font-size:1.3rem ;
+    color: white;
+    text-decoration: none;
+}
+.premium-content .address span {
+    display: flex;
+    align-items: start;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    
+}
+.premium-content .contact-info {
+    font-size: 1.3rem;
+    color: #ccc; /* Light gray for contact info */
+}
+
+.premium-content .contact-info  span {
+    display: flex;
+    align-items: start;
+    flex-direction: row;
+    justify-content: start;
+    gap: 20px;
+}
+
+.premium-content .contact-info > span a{
+    font-family: poppins;
+    font-size:1.3rem ;
+    color: white;
+    text-decoration: none;
+
+   
+
+}
+.contact-form {
+    background: #000; /* Black background */
+    padding: 2rem;
+    width: 50%;
+}
+.contact-form h2 {
+    margin-bottom: 1.5rem;
+    font-size: 2.5rem;
+    color: #fff; /* White text */
+    font-family: Host Grotesk;
+}
+.form-group {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+    background: #333; /* Dark input background */
+    color: #fff; /* White text */
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #ffdd00; /* Yellow border on focus */
+}
+.form-group label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 1rem;
+    color: #999;
+    font-family: poppins;
+    transition: all 0.3s ease;
+    pointer-events: none;
+    background: transparent; /* Transparent background */
+}
+.form-group input:focus + label,
+.form-group select:focus + label,
+.form-group textarea:focus + label,
+.form-group input:not(:placeholder-shown) + label,
+.form-group select:not(:placeholder-shown) + label,
+.form-group textarea:not(:placeholder-shown) + label {
+    top: -10px;
+    left: 10px;
+    font-size: 0.8rem;
+    color: #ffdd00; /* Yellow label on focus */
+    background: #000; /* Black background */
+    padding: 0 5px;
+}
+.form-group select {
+    appearance: none; /* Remove default arrow */
+    background: #333 url("data:image/svg+xml;utf8,<svg fill='white' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/><path d='M0 0h24v24H0z' fill='none'/></svg>") no-repeat right 10px center;
+    background-size: 12px;
+}
+.form-group textarea {
+    resize: vertical; /* Allow vertical resizing */
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background: #ffdd00; /* Yellow button */
+    color: #000; /* Black text */
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+button:hover {
+    background: #e6c200; /* Darker yellow on hover */
+}
+/* Dropdown animation */
+@keyframes dropdownAnimation {
+    0% {
+        transform: translateY(-10px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.form-group select:focus {
+    animation: dropdownAnimation 0.5s ease;
+}
+  /* contact Section End */

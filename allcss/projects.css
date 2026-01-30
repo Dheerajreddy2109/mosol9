@@ -1,0 +1,246 @@
+
+
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    /* overflow: hidden; */
+  
+  }
+
+
+/* gsap zoom start */
+.scrollzoom-wrapper,
+        .scrollzoom-content {
+           
+                position: relative;
+                width: 100%;
+                height: 100vh;
+                overflow: hidden;
+                
+            
+        }
+
+
+
+
+        .scrollzoom-content .scrollzoom-section {
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+          
+            /* align-items: center; */
+        }
+
+        .scrollzoom-content .scrollzoom-section.scrollzoom-hero {
+            /* background-color: #ffdd00; */
+            width: 100%;
+            height: 100vh;
+          
+        }
+
+        .scrollzoom-image-container {
+            width: 100%;
+            height: 100vh;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 2;
+            perspective: 500px;
+            overflow: hidden;
+        }
+
+        .scrollzoom-image-container img {
+            width: 100%;
+            height: auto;
+        }
+
+        .scrolling-text-for-banner {
+          width: 100%;
+          display: flex;
+          justify-content: flex-start;
+          align-items: center;
+          flex-shrink: 0;
+          background-color: #ffdd00;
+          position: relative;
+          overflow: hidden; /* Hide overflow to create a seamless scroll */
+        }
+        
+        .scrolling-text-for-banner p {
+          width: fit-content;
+          font-family: rubik;
+          font-size: 250px; /* Adjust font size as needed */
+          font-weight: 600;
+          white-space: nowrap; /* Prevent text from wrapping */
+          animation: text-scrolling-otherpages 55s linear infinite; /* Adjust duration as needed */
+          padding-right: 20px; /* Add spacing between text copies */
+        }
+        
+        @keyframes text-scrolling-otherpages {
+          from {
+            transform: translateX(0%); /* Start from the right side of the container */
+          }
+          to {
+            transform: translateX(-100%); /* Move to the left side of the container */
+          }
+        }
+/* gsap zoom End */
+
+
+
+
+
+  
+  /*projects section start  */
+
+  
+
+.project-section{
+  padding-top: 230px;
+  padding-bottom: 200px;
+  background-color: black;
+  padding-left:50px ;
+  padding-right: 50px ;
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: -10px;
+
+
+}
+.btn-black{
+  width: fit-content;
+  padding: 6px 15px;
+  border: solid rgb(255, 255, 255) 2px;
+  border-radius: 50px;
+}
+.btn-black a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-family: Host Grotesk;
+  font-size: 15px;
+  border: none;
+  font-weight: 600;
+}
+.hori-line-yellow{
+  margin-left: 235px;
+  width: 3%;
+  height: 2%;
+  background-color:#ffdd00;
+  border: none;
+}
+.text-head-white strong{
+  margin-right: 160px;
+  font-style: italic;
+}
+.margin-bottom{
+  margin-bottom: -65px;
+}
+
+
+.textanimation {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+
+.btn-black {
+  margin: 20px;
+  display: inline-block;
+}
+
+.hori-line-yellow {
+  width: 100px;
+  height: 4px;
+  background: yellow;
+  margin-top: 10px;
+}
+
+
+.image-container-hover{
+   margin-top: 100px; 
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content:space-around;
+}
+.img-opacity:hover{
+  opacity: 0.7;
+
+}
+.margin-top-img-sec{
+  margin-top: 70px;
+}
+
+.image-container-hover img{
+  width: 620px;
+  height: auto;
+
+}
+
+
+.btn-black-hover{
+  width: fit-content;
+  padding: 6px 15px;
+  border: solid rgb(255, 255, 255) 2px;
+  border-radius: 50px;
+}
+.btn-black-hover:hover{
+  background-color: #ffdd00;
+}
+
+.btn-black-hover:hover a{
+ color: #000000;
+}
+
+
+.btn-black-hover a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-family: Host Grotesk;
+  font-size: 15px;
+  border: none;
+  font-weight: 600;
+}
+.hover-bgchange{
+  margin-top: 20px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-direction: row;
+  gap: 20px;
+}
+.prject-section-text{
+  margin-top: 20px;
+  color: white;
+  font-family: Host Grotesk;
+  font-size: 38px;
+  font-weight: 400;
+
+} 
+
+  /*projects section End  */

@@ -1,0 +1,1046 @@
+
+
+
+/* load animation start */
+body {
+ 
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+
+
+
+/* load animation End */
+
+
+
+
+
+.text {
+  font-family: "arponasans", serif;
+  font-size: 22.5em;
+  font-weight: 800;
+  padding: 0 50px;
+  color: black;
+  white-space: nowrap;
+  will-change: transform;
+  transition: transform 1s ease-out;
+  /* Smoother transition for horizontal scroll */
+}
+
+
+
+
+/* nav-bar start */
+.text-p {
+    /* position: static; */
+    font-family: Host Grotesk;
+    font-size: 20px;
+    font-weight: 400;
+  }
+  .text-head{
+    font-family: Host Grotesk;
+    font-size: 70px;
+    font-weight: 500;
+    line-height: 70px;
+  }
+  .text-head-white{
+    font-family: Host Grotesk;
+    color: white;
+    font-size: 70px;
+    font-weight: 500;
+    line-height: 70px;
+  }
+  
+  .nav-bar {
+    width: 100%;
+    margin-top: -20px;
+   
+    /* background-color: #ffdd00; */
+  
+  }
+  
+  .nav-bar  img {
+    position: absolute;
+    top: 5%;
+    left: 2%;
+    width: auto;
+    height: 60px;
+  
+    z-index: 100;
+  }
+  
+  .nav-button {
+    width: 120px;
+    height: 60px;
+    background: white;
+    border-radius: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 15px;
+    position: fixed;
+    top: 5%;
+    left: 88%;
+    z-index: 2000000000;
+    cursor: pointer;
+    overflow: hidden;
+    transition: width 0.4s ease-in-out, transform 0.4s ease-in-out;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-button:hover {
+    width: 180px;
+    transform: translateX(-60px);
+}
+
+
+.nav-label {
+    font-size: 18px;
+    font-family: Host Grotesk;
+    font-weight: bold;
+    color: #333;
+    opacity: 0;
+    margin-left: 10px;
+    transform: translateX(20px);
+    transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
+    /* z-index: 20000000; */
+
+}
+
+.nav-button:hover .nav-label {
+  transform: translateX(0px);
+
+    opacity: 1;
+}
+
+.nav-indicator {
+    width: 45px;
+    height: 45px;
+    background: #ffdd00;
+    border-radius: 50%;
+    position: absolute;
+    right: 10px;
+    z-index: 20000000;
+    transition: .4s ease-in-out;
+
+}
+
+.nav-button:hover .nav-indicator  {
+  background-color: #000000;
+  transition: .4s ease-in-out;
+
+}
+
+
+.nav-icon {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    left: 15px;
+    transition: transform 0.4s ease-in-out;
+    z-index: 20000000;
+
+}
+
+.nav-button:hover .nav-icon {
+    transform: scale(1.2);
+}
+  
+  /* nav-bar End */
+  
+  
+  
+  /* popup start */
+   /* Trigger Button */
+   .open-popup {
+ 
+    cursor: pointer;
+    
+  }
+  
+  /* Pop-Up Background */
+  .popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: #FFD700;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000000000000000000000000;
+  
+  
+  }
+  
+  /* Pop-Up Container */
+  .popup-container {
+    background: white;
+    width: 94%;
+    height: 88%;
+    padding: 30px;
+    border-radius: 15px;
+    position: relative;
+    text-align: left;
+    animation: fadeIn 1s;
+    opacity: 0;
+  transform: translateY(-150%);
+  z-index: 20000000000;
+  }
+  
+  /* Close Button */
+  .popup-close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 44px;
+    font-weight: 300;
+    cursor: pointer;
+  }
+  
+  
+  /* Animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-150%);
+    }
+  
+    to {
+      opacity: 1;
+      transform: translateY(0%);
+    }
+  }
+  
+  @keyframes fadeOut {
+    from {
+      opacity: 1;
+      transform: translateY(0%);
+    }
+  
+    to {
+      opacity: 0;
+      transform: translateY(-150%);
+    }
+  }
+  
+  @keyframes fadeInOverlay {
+    from {
+      opacity: 0;
+      visibility: hidden;
+    }
+  
+    to {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+  
+  @keyframes fadeOutOverlay {
+    from {
+      opacity: 1;
+      visibility: visible;
+    }
+  
+    to {
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
+  
+  
+  
+  
+  
+  
+  /* inside the popup start*/
+  
+  
+  .inside-popup-section{
+    width: 100%;
+    height: 100%;
+    /* background-color: antiquewhite; */
+    display: flex;
+  }
+  
+  .inside-popup-container-1{
+    width: 60%;
+    /* background-color: #695151; */
+    height: 100%;
+    /* overflow: hidden; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: start;
+    
+  }
+  
+  .hover-text-header-services{
+    display: flex;
+    justify-content: start;
+    align-items:center;
+    flex-direction: row;
+    width: 100%;
+  }
+  .text-hover-icon-come {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: row;
+    /* background-color: darkblue; */
+    margin-bottom: 2px;
+    gap: 15px;
+    
+  }
+  .text-hover-icon-come a{
+    transition: 0.5s ease-in-out;
+    transform: translateX(-50px);
+    cursor: pointer;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 55px;
+    /* background-color: #333; */
+    font-family: Host Grotesk;
+    text-transform:uppercase;
+
+    
+  }
+  .text-hover-icon-come:hover  a{
+    transform: translateX(0px);
+    transition: 0.5s ease-in-out;
+    /* color: #FFD700; */
+  }
+  
+  
+  .text-hover-icon-come i{
+    /* transform: scale(0); */
+    /* opacity: 0; */
+    visibility: hidden;
+    color: #ffdd00;
+    font-size: 45px;
+  
+  }
+  
+  
+  .text-hover-icon-come:hover i{
+    animation: iconinpopup 0.6s both;
+    visibility: visible;
+  }
+  
+  
+  @keyframes iconinpopup {
+    from{
+      transform: scale(0);
+    opacity: 0;
+  
+    }
+    to{
+      transform: scale(1);
+    opacity: 1;
+  
+    }
+    
+  }
+  
+  .hover-text-header-quciklinks{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: #FFD700; */
+    height: 20%;
+    width: 60%;
+    padding-left: 25px;
+  }
+  
+  
+  .hover-btn-inpopup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   border: 2px solid black;
+    transition: 0.3s ease-in-out;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 40px;
+    cursor: pointer;
+    background: linear-gradient(to bottom, #ffffff 50%, transparent 50%);
+    background-size: 100% 200%;
+    background-position: top;
+  }
+  
+  
+  .hover-btn-inpopup:hover {
+    background-color: rgb(0, 0, 0);
+    background-position: bottom;
+  }
+  
+  .hover-btn-inpopup a{
+    color: black;
+    font-family: poppins;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .hover-btn-inpopup:hover a{
+  color: white;
+  }
+  
+  .inside-popup-container-2{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    width: 40%;
+    padding-top: 40px;
+    /* background-color: #b94040; */
+    height: 100%;
+  }
+  
+  .popup-text-projects{
+    /* position:absolute; */
+    margin-top: -10px;
+
+    font-family: Host Grotesk;
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 10px;
+    /* z-index: 1 !important; */
+  }
+  
+  .center {
+    text-align: center;
+    z-index: 0 !important;
+    cursor: pointer;
+    height: 30vh;
+    position: relative;
+  }
+  #MonValley{
+    height: 40vh;
+    
+  }
+  
+  
+  
+  #MonValley #BrightDoor {
+    transition: all 0.3s ease-in-out;
+    opacity: 0;
+  }
+  
+  #MonValley:hover #BrightDoor {
+    opacity: 1;
+  }
+  #MonValley #Step1 {
+    transition: all 0.65s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step1 {
+    transform: translate(0px, 0px);
+  }
+  
+  #MonValley #Step2 {
+    transition: all 0.6s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step2 {
+    transform: translate(0px, 0px);
+  }
+  #MonValley #Step3 {
+    transition: all 0.55s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step3 {
+    transform: translate(0px, 0px);
+  }
+  #MonValley #Step4 {
+    transition: all 0.5s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step4 {
+    transform: translate(0px, 0px);
+  }
+  #MonValley #Step5 {
+    transition: all 0.45s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step5 {
+    transform: translate(0px, 0px);
+  }
+  #MonValley #Step6 {
+    transition: all 0.4s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step6 {
+    transform: translate(0px, 0px);
+  }
+  #MonValley #Step7 {
+    transition: all 0.35s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step7 {
+    transform: translate(0px, 0px);
+  }
+  #MonValley #Step8 {
+    transition: all 0.3s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step8 {
+    transform: translate(0px, 0px);
+  }
+  #MonValley #Step9 {
+    transition: all 0.25s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step9 {
+    transform: translate(0px, 0px);
+  }
+  #MonValley #Step10 {
+    transition: all 0.2s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step10 {
+    transform: translate(0px, 0px);
+  }
+  #MonValley #Step11 {
+    transition: all 0.15s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step11 {
+    transform: translate(0px, 0px);
+  }
+  #MonValley #Step12 {
+    transition: all 0.1s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step12 {
+    transform: translate(0px, 0px);
+  }
+  #MonValley #Step13 {
+    transition: all 0.05s ease-in-out;
+    transform: translate(0px, 150px);
+  }
+  #MonValley:hover #Step13 {
+    transform: translate(0px, 0px);
+  }
+  
+  
+  
+  
+  
+  .flash {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    background:#ffdd00;
+    border-radius: 50%;
+    transform: scale(0);
+    /* opacity: 0; */
+    /* filter: blur(0px); */
+    z-index: 20000000;
+    transition: transform 1s ease-out;
+    pointer-events: none;
+  }
+  
+  .flash.active {
+    transform: scale(170);
+    z-index: 20000000;
+    /* animation: stepsanimation 1s forwards; */
+    opacity: 1;
+  }
+  
+  /* @keyframes stepsanimation {
+    from{
+      background-color: rgb(255, 215, 0,1);
+    }
+    to{
+      background-color: rgb(255, 215, 0,1);
+    }
+    
+  }
+   */
+  
+  
+  
+  
+  
+  /* inside the popup End */
+  
+  
+  
+
+
+
+
+  .socials-container-inside-popup{
+    display: flex;
+    margin-top: 34%;
+    z-index: 0;
+
+  }
+
+
+  .pop-socials-ul {
+    display: flex;
+    /* z-index: 0; */
+  }
+  .pop-socials-ul.active {
+   visibility: hidden;
+  }
+  
+  .pop-socials-li {
+    list-style: none;
+    
+  }
+ 
+  
+  .pop-socials-li a {
+    width: 60px;
+    height: 60px;
+    background-color: #fff;
+    text-align: center;
+    
+    margin: 0 10px;
+    display: block;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #ffdd00;
+    /* z-index: 1000; */
+    text-decoration: none;
+  }
+  
+  .pop-socials-li a .icon {
+    position: relative;
+    text-decoration: none;
+    color: #262626;
+    transition: .5s;
+    z-index: 0;
+    font-size: 20px;
+  }
+  
+  .pop-socials-li a:hover .icon {
+    color: #fff;
+    transform: rotateY(360deg);
+  }
+  
+  .pop-socials-li a:before {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #f00;
+    transition: .5s;
+    /* z-index: 2; */
+  }
+  
+  .pop-socials-li a:hover:before {
+    top: 0;
+  }
+  
+  .pop-socials-li a:before {
+    background: #000000;
+  }
+  
+  
+  
+  
+  /* popup End */
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+  
+/* footer-section start */
+
+.footer-section{
+    /* height: 200vh; */
+    background-color: #FFDd00;
+    padding: 0;
+    overflow: hidden;
+    padding-top: 30px;
+    padding-bottom: 10px;
+    
+  }
+  .footer-text-container{
+    
+    width: 100%;
+    color: black;
+    font-size: 31.5em;
+    text-align: center;
+    font-family: poppins;
+    font-weight:700 ;
+  
+  }
+  .footer-image-container{
+    margin-top: -700px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+  }
+  .footer-image-container img{
+    width: 50%;
+    height: auto;
+    
+  }
+  
+  
+  
+  
+  .footer-scroll-container{
+    margin-top: -25vh;
+    margin-left: -50px;
+    z-index: 100;
+    rotate: -10deg;
+    width: 110%;
+    overflow: hidden;
+  }
+
+
+  .party-zone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 15vh;
+    background-color: rgb(255, 255, 255,0.9);  
+    overflow: hidden;
+    position: relative;
+  }
+  
+  .happy-train {
+    display: flex;
+    animation: joy-ride 10s linear infinite;
+    white-space: nowrap;
+    border-top: 2px solid #333;
+    border-bottom: 2px solid #333;
+    padding: 17px 0;
+  }
+  
+  .joyful-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    margin-right: 24px;
+  }
+  
+  .happy-spin {
+    height: 25px;
+    width: 25px;
+    animation: wild-spin 5s linear infinite;
+  }
+  
+  .fun-text {
+    font-family: poppins;
+    font-size: 25px;
+    font-weight: 400;
+    color: #000000;
+  }
+  
+  /* Animations */
+  @keyframes joy-ride {
+    to {
+      transform: translateX(-35%);
+    }
+  }
+  
+  @keyframes wild-spin {
+    from {
+      transform: rotate(0deg);
+    }
+  
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+  
+  
+  
+  
+  
+  
+  .action-zone {
+    margin-top: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* height: 10vh; */
+    /* background-color: black; */
+    padding-bottom: 100px;
+  }
+  
+  /* Button Styling */
+  .clicky-button {
+    margin-top: -200px !important;
+    display: inline-flex;
+    align-items: center;
+    padding: 14px 35px;
+    font-size: 14px;
+    font-weight: bold;
+    background: #ffdd00;
+    color: black;
+    border: 2px solid black;
+    border-radius: 50px;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+  }
+  
+  /* Hover Effects */
+  .clicky-button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 0;
+    border-radius: 50px;
+  }
+  
+  .clicky-button:hover {
+    color: #ffdd00;
+    border: 2px solid #000000;
+  }
+  
+  .clicky-button:hover::before {
+    opacity: 1;
+  }
+  
+  .button-label {
+    position: relative;
+    z-index: 2;
+    transition: transform 0.4s ease;
+  }
+  
+  .clicky-button:hover .button-label {
+    transform: translateX(-8px);
+  }
+  
+  /* Icon Styling */
+  .lightning-icon {
+    font-size: 18px;
+    margin-left: 12px;
+    color: black;
+    position: relative;
+    z-index: 2;
+    transition: transform 0.4s ease, color 0.3s ease;
+  }
+  
+  /* Icon Animation */
+  .clicky-button:hover .lightning-icon {
+    transform: translateX(10px) rotate(360deg);
+    color: white;
+  }
+  
+  .footer-main-sectrion{
+    margin-top: 60px;
+    background-color: #ffdd00;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+  .footer-img-container img{
+    width: auto;
+    height: 80px;
+  
+  }
+  
+  
+  .text-head strong{
+    margin-right: 160px;
+    font-style: italic;
+  }
+  
+  
+  .hori-line-white{
+    margin-top: -28px;
+    margin-left: 235px;
+    width: 15%;
+    height: 6px;
+    background-color:#ffffff;
+    border: none;
+  }
+  
+  
+  
+  .footer-infromation-container{
+    margin-top: 120px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+  
+  }
+  
+  
+  
+  
+  
+  
+  .container-info-one{
+    width: 20%;
+    height: 50vh;
+    /* background-color: antiquewhite; */
+   transform: rotate(8deg);
+  }
+  .circle-btn {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: rgb(255, 255, 255);
+    color: #000000;
+    font-size: 23px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    overflow: hidden;
+    transition: color .5s linear;
+    animation: expandbtn 2s  infinite ease-in-out ;
+    border: none;
+  }
+  
+  
+  
+  .circle-btn::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300%;
+    height: 300%;
+    background-color: #000000;
+    transition: all .5s ease;
+    border-radius: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    z-index: 2;
+  }
+  
+  /* Hover effect - animate background color from center */
+  .circle-btn:hover::before {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  
+  .circle-btn:hover {
+    /* background-color: black; */
+    border: none;
+    background-color: transparent;
+  
+  }
+  .circle-btn:hover p{
+  
+    color: rgb(255, 255, 255);
+    z-index: 50;
+  
+  }
+  @keyframes expandbtn {
+  0% {
+  transform: scale(0.9); /* Start from 0.9 scale */
+  }
+  50% {
+  transform: scale(1); /* Scale to 1 */
+  }
+  100% {
+  transform: scale(0.9); /* Scale back to 0.9 */
+  }
+  }
+  
+  
+  .btn-footer {
+    /* margin: 50px; */
+    width: fit-content;
+    padding: 6px 15px;
+    border: solid rgb(0, 0, 0) 2px;
+    border-radius: 50px;
+  }
+  
+  
+  .btn-footer a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-family: Host Grotesk;
+    font-size: 15px;
+    border: none;
+    font-weight: 600;
+  }
+  
+  
+  
+  .container-info-two{
+    width: 20%;
+    height: 50vh;
+    /* background-color: antiquewhite; */
+    padding: 30px;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  
+  
+  
+  .container-info-three{
+    width: 20%;
+    height: 50vh;
+    /* background-color: antiquewhite; */
+    padding: 30px;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  
+  
+  
+  
+  
+  .footer-scroll-area {
+  
+    margin-top: -50px;
+  
+    z-index: 100;
+    border-top: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+    width: 100%;
+    overflow: hidden;
+  }
+  
+  
+  
+  /* footer-section End */
+  
